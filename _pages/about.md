@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral researcher at Cornell Tech, working in the Matter of Tech Lab, co-supervised by [Gershon Elber](https://gershonelber.org/) and [Thijs Roumen](https://thijsroumen.eu/).
+I am a postdoctoral researcher at Cornell Tech, working in the [Matter of Tech Lab](https://www.matteroftechlab.org/), co-supervised by [Gershon Elber](https://gershonelber.org/) and [Thijs Roumen](https://thijsroumen.eu/).
 
 My research focuses on the design of lightweight structures using stress-based volumetric representations, with the goal of reducing material usage, weight, and fabrication time through computational design and 3D printing technologies. I am also exploring the design of multi-stream fractal heat exchangers using volumetric representations.
 
